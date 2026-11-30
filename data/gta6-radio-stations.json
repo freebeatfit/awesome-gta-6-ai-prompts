@@ -1,0 +1,148 @@
+[
+  {
+    "name": "Flash FM",
+    "genre": "Pop & Dance-Pop",
+    "track_count": 80,
+    "host": "Robyn & Alex Consani",
+    "style_preset_prompt": "Flash FM Vice Beach dance-pop hit: sparkling synth hooks, four-on-the-floor club groove, euphoric rooftop summer vocals, glossy radio production at 122 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=flash-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Vice City FM",
+    "genre": "80s Synth-Pop & New Wave",
+    "track_count": 71,
+    "host": "\"Weird Al\" Yankovic (DJ Al) & Brigitte Nielsen",
+    "style_preset_prompt": "Vice City FM 1980s synth-pop and new wave anthem: shimmering Juno chords, gated snare drums, nostalgic Miami night-drive bassline, catchy retro chorus at 116 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=vice-city-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "V-Rock",
+    "genre": "Classic & Arena Rock",
+    "track_count": 70,
+    "host": "Lindsey Buckingham & Michael McDonald",
+    "style_preset_prompt": "V-Rock classic 80s arena rock anthem: soaring electric guitar riffs, stadium drums, high-octane Leonida highway chase energy, rebellious chorus at 128 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=v-rock&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Cocoteo FM",
+    "genre": "Reggaeton, Dembow, Bachata & Merengue",
+    "track_count": 30,
+    "host": "Bad Bunny (El Martillo) & RaiNao (La Gata)",
+    "style_preset_prompt": "Cocoteo FM Leonida reggaeton and dembow club banger: heavy perreo bass, crisp Latin percussion, sultry Vice Beach midnight vibe, hypnotic hook at 96 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=cocoteo-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Honey FM",
+    "genre": "90s–2000s R&B & Soul",
+    "track_count": 52,
+    "host": "Chilli & T-Boz (TLC)",
+    "style_preset_prompt": "Honey FM 90s-2000s R&B and neo-soul slow jam: silky electric piano chords, crisp boom-bap groove, lush stacked vocal harmonies, warm Vice City midnight cruise vibe at 90 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=honey-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Worldwide FM",
+    "genre": "Global Electronica, Chillout & Jazz-Funk",
+    "track_count": 41,
+    "host": "Gilles Peterson",
+    "style_preset_prompt": "Worldwide FM late-night Vice City electronica and jazz-funk fusion: deep house pulse, analog arpeggios, sleek Leonida club atmosphere at 120 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=worldwide-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Dirty South Classics",
+    "genre": "Southern Hip-Hop, Crunk & Miami Bass",
+    "track_count": 39,
+    "host": "Trina & Trick Daddy",
+    "style_preset_prompt": "Dirty South Classics Miami bass hip-hop track: booming 808 sub-bass, rapid hi-hats, brass stabs, late-night Leonida street cruiser energy at 92 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=dirty-south-classics&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Stockyard FM",
+    "genre": "Indie Dance, Electroclash & Underground Club",
+    "track_count": 37,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=worldwide-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Emotion 98.3",
+    "genre": "Power Ballads, Soft Rock & 80s Synth",
+    "track_count": 35,
+    "host": "Doug Van Dyke",
+    "style_preset_prompt": "Emotion 98.3 1980s power ballad and warm R&B slow jam: lush analog pads, saxophone flourish, neon coastal sunset romance at 84 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=emotion-98-3&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "AfroBank FM",
+    "genre": "Afrobeats & Amapiano",
+    "track_count": 31,
+    "host": "Burna Boy & Palms Trax",
+    "style_preset_prompt": "AfroBank FM Afrobeats and Amapiano groove: hypnotic log-drum bass, warm sunlit guitar plucks, smooth coastal party percussion at 112 BPM.",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=afrobank-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Radio La Ola",
+    "genre": "Classic Latin Pop, Salsa & Tropical",
+    "track_count": 25,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=cocoteo-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Kaleidoscope FM",
+    "genre": "International Pop & Global Rarities",
+    "track_count": 18,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=flash-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Back Country Radio",
+    "genre": "Outlaw Country & Southern Folk",
+    "track_count": 28,
+    "host": "Morgan Wallen, Lana Del Rey & Jeremy Dufrene",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=v-rock&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "CircoLoco Records Radio",
+    "genre": "House & Techno",
+    "track_count": 34,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=worldwide-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Gloriana Blues Radio",
+    "genre": "Classic & Southern Blues",
+    "track_count": 22,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=v-rock&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Leonida Jazz Radio",
+    "genre": "Jazz Fusion & Late-Night Grooves",
+    "track_count": 24,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=worldwide-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Radio On-U",
+    "genre": "Reggae & Dub",
+    "track_count": 26,
+    "host": "Adrian Sherwood",
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=afrobank-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Symphony FM",
+    "genre": "Classical & Orchestral Score",
+    "track_count": 20,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=gta6-theme&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "The Chamber 106.6",
+    "genre": "Heavy Metal & Thrash",
+    "track_count": 27,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=v-rock&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "The Vault Radio",
+    "genre": "Unlockable Underground House & Club",
+    "track_count": 21,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=worldwide-fm&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  },
+  {
+    "name": "Vice City Rap Radio",
+    "genre": "Classic Hip-Hop & Underground Rap",
+    "track_count": 40,
+    "freebeat_link": "https://freebeat.ai/gta-6-music-generator?preset=dirty-south-classics&utm_source=github&utm_medium=awesome_repo&utm_campaign=gta6"
+  }
+]
